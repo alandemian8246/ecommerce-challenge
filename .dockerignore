@@ -1,0 +1,10 @@
+.git
+.cpcache
+.shadow-cljs
+.clj-kondo/.cache
+.lsp
+node_modules
+target
+resources/public/js
+*.pdf
+LoanPro*.csv

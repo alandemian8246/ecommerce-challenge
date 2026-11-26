@@ -1,0 +1,11 @@
+.cpcache/
+.shadow-cljs/
+.clj-kondo/.cache/
+.lsp/
+.nrepl-port
+node_modules/
+target/
+resources/public/js/
+*.pdf
+LoanPro*.csv
+.env
